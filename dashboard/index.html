@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SDG 13: Who is responsible for carbon emissions?</title>
+<meta name="description" content="Carbon dioxide emissions by person, by country and added up since 1970, with World Bank data.">
+<meta name="theme-color" content="#0e0b16">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="goal.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<header class="wrap">
+  <h1>Who is responsible for carbon emissions?</h1>
+  <p class="finding" id="finding">The average person in the United States causes as much carbon dioxide in about 10 days as the average person in Kenya does in a whole year.</p>
+  <p class="goal">Sustainable Development Goal 13, Climate Action. By Clarence Karanja.</p>
+  <noscript><p class="note">The charts need JavaScript. The same figures are in the results folder of this project.</p></noscript>
+</header>
+
+<section class="wrap" aria-labelledby="h-guess">
+  <div class="panel guess">
+    <div>
+      <h2 id="h-guess">Guess first</h2>
+      <p class="ask"><label for="guess">Counting from 1 January, by what date has the average person in the United States caused as much CO₂ as the average Kenyan does all year?</label></p>
+      <input type="range" id="guess" min="1" max="365" step="1" value="120">
+      <div class="field"><output id="guess-out" for="guess">30 April</output><button type="button" class="main" id="check">Check my guess</button></div>
+    </div>
+    <div>
+      <div class="year" id="guess-year"></div>
+      <p class="answer" id="answer" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-pair">
+  <h2 id="h-pair">Try any two countries</h2>
+  <p class="lead">Each dot is a day. The filled dots show how long the first country takes to match a whole year in the second.</p>
+  <div class="panel">
+    <div class="pickers">
+      <div class="field"><label for="fast">First country</label><select id="fast"></select></div>
+      <div class="field"><label for="slow">Second country</label><select id="slow"></select></div>
+      <button type="button" id="swap">Swap</button>
+    </div>
+    <p class="says" id="pair-says" aria-live="polite"></p>
+    <div class="year wide" id="pair-year"></div>
+    <div class="tools" id="line-tools"></div>
+    <p class="unit" id="unit"></p>
+    <div id="lines"></div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-rank">
+  <h2 id="h-rank">The answer depends on how you count</h2>
+  <p class="lead">Gulf states lead per person. China leads in total. Added up since 1970, China and the United States are almost level.</p>
+  <div class="panel">
+    <div class="tools" id="rank-tools"></div>
+    <p class="says short" id="rank-says" aria-live="polite"></p>
+    <div id="ranking"></div>
+    <p class="note">Countries with fewer than one million people are left out of this list.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-share">
+  <h2 id="h-share">People and emissions do not line up</h2>
+  <p class="lead">Sub-Saharan Africa has 15.8% of the world’s people and causes 2.4% of its carbon dioxide.</p>
+  <div class="panel">
+    <div class="tools" id="share-tools"></div>
+    <div id="shares"></div>
+    <p class="note">The share of people is for 2024 in both views.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-src">
+  <h2 id="h-src">Sources and limits</h2>
+  <div class="src">
+    <ul>
+      <li>World Bank, World Development Indicators: carbon dioxide per person (EN.GHG.CO2.PC.CE.AR5), from the EDGAR database of the European Commission’s Joint Research Centre; population (SP.POP.TOTL), from the United Nations and national statistical offices.</li>
+      <li id="dates"></li>
+      <li>Licence: CC BY 4.0.</li>
+    </ul>
+    <ul>
+      <li>Clearing forest and other land use is not counted. That matters most for countries such as Brazil, Indonesia and the Democratic Republic of the Congo.</li>
+      <li>Emissions are counted where they happen. Goods made in China for buyers elsewhere count for China.</li>
+      <li>Only carbon dioxide is included, not methane or other gases.</li>
+      <li>“Since 1970” leaves out earlier emissions, which were mostly from Europe and North America.</li>
+      <li>An average hides large differences between rich and poor people in the same country. There is no forecast here.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Data: EDGAR (European Commission), United Nations and World Bank, through the World Bank, CC BY 4.0. Method, code and full tables: <a href="https://github.com/ClarenceKaranja/SDG13-Carbon-Emissions-Responsibility-Analysis">project repository</a>.</div></footer>
+<script src="kit.js"></script>
+<script src="data.js"></script>
+<script src="goal.js"></script>
+</body>
+</html>
